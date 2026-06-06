@@ -22,7 +22,7 @@ A simple command-line Expense Tracker built with Python that helps users record 
 ```text
 expense-tracker/
 │
-├── minipro.py
+├── expense_tracker.py
 ├── expenses.json
 └── README.md
 ```
