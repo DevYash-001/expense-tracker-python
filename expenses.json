@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 5000.0,
+        "category": "food",
+        "date": "2025-11-11"
+    },
+    {
+        "amount": 5000.0,
+        "category": "transport",
+        "date": "2025-11-11"
+    }
+]
