@@ -44,7 +44,7 @@ cd expense-tracker
 ### Run Program
 
 ```bash
-python minipro.py
+python expense_tracker.py
 ```
 
 ## 📖 Application Menu
